@@ -56,6 +56,8 @@ import ExpressEntryFundAdjustements from './Blog-Details/ExpressEntryFundAdjuste
 import July2025 from './Newsletter/July2025';
 import HotelFundingAsylym from './Blog-Details/HotelFundingAsylym';
 import August2025 from './Newsletter/August2025';
+import September12025 from './Newsletter/September12025';
+import September22025 from './Newsletter/September22025';
 
 function App() {
   return (
@@ -115,6 +117,8 @@ function App() {
         <Route path="/newsletter-june-2025" element={<June2025 />} />
         <Route path="/newsletter-july-2025" element={<July2025 />} />
         <Route path="/newsletter-august-2025" element={<August2025 />} />
+        <Route path="/newsletter1-september-2025" element={<September12025 />} />
+        <Route path="/newsletter2-september-2025" element={<September22025 />} />
       </Routes>
       <Footer />
     </Router>

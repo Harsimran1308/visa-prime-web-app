@@ -5,6 +5,24 @@ const News = () => {
   // Sample data array
   const [newsData] = useState([
     {
+      id: 19,
+      imgSrc: "/img/Newsletter/Latest Processing Times.png",
+      author: "Ketan Khaira",
+      date: "26 September, 2025",
+      description:
+        "Latest IRCC Processing Times & Immigration Updates – September 2025",
+      redirectUrl: "/newsletter1-september-2025",
+    },
+    {
+      id: 18,
+      imgSrc: "/img/Newsletter/Canada Boosts 2025 Immigration in Provinces.png",
+      author: "Ketan Khaira",
+      date: "26 September, 2025",
+      description:
+        "Canada Boosts 2025 Immigration Quotas for Four Provinces Amid Policy Shift",
+      redirectUrl: "/newsletter2-september-2025",
+    },
+    {
       id: 17,
       imgSrc: "/img/Newsletter/New Express Entry Categories proposed.png",
       author: "Ketan Khaira",
