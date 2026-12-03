@@ -58,6 +58,8 @@ import HotelFundingAsylym from './Blog-Details/HotelFundingAsylym';
 import August2025 from './Newsletter/August2025';
 import September12025 from './Newsletter/September12025';
 import September22025 from './Newsletter/September22025';
+import CanadaNewImmigrationPlan from './Blog-Details/CanadaNewImmigrationPlan';
+import NewRulesExpressEntry from './Blog-Details/NewRulesExpressEntry';
 
 function App() {
   return (
@@ -99,6 +101,8 @@ function App() {
         <Route path="/canada-population-growth-stalled" element={<CanadaPopulationGrowth/>} />
         <Route path="/key-developments-express-entry-fund-adjustements" element={<ExpressEntryFundAdjustements/>} />
         <Route path="/end-of-federal-hotel-funding-for-asylum-seeker" element={<HotelFundingAsylym/>} />
+        <Route path="/canada-new-immigration-plan" element={<CanadaNewImmigrationPlan/>} />
+        <Route path="/new-rules-issued-for-express-entry" element={<NewRulesExpressEntry />} />
         {/* Newsletter links */}
         <Route path="/newsletter-november-2024" element={<November2024 />}/>
         <Route path="/newsletter-october-2024" element={<October2024 />}/>

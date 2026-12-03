@@ -6,6 +6,28 @@ const HomeBlog = () => {
   const blogData = [
     {
       id: 1,
+      imgSrc: "img/Blogs/Canada’s Immigration Plan confirmed-Image.png",
+      author: "Ketan Khaira",
+      date: "2 Dec, 2026",
+      title:
+        "Canada’s New Immigration Plan",
+      description:
+        "CANADA'S 2027-2029 IMMIGRATION PLAN:WHAT'S CONFIRMED",
+      redirectURl: "/canada-new-immigration-plan",
+    },
+    {
+      id: 2,
+      imgSrc: "img/Blogs/New Rules issued for Express Entry -Image.png",
+      author: "Ketan Khaira",
+      date: "2 Dec, 2026",
+      title:
+        "New Rules issued for Express Entry",
+      description:
+        "New Rules issued for Express Entry",
+      redirectURl: "/new-rules-issued-for-express-entry",
+    },
+    {
+      id: 3,
       imgSrc: "img/Blogs/End of Federal Hotel Funding for Asylum Seekers.png",
       author: "Ketan Khaira",
       date: "18 August, 2025",
@@ -16,7 +38,7 @@ const HomeBlog = () => {
       redirectURl: "/end-of-federal-hotel-funding-for-asylum-seeker",
     },
     {
-      id: 2,
+      id: 4,
       imgSrc: "img/Blogs/Key Developments Express Entry_Funds_LMIA.png",
       author: "Ketan Khaira",
       date: "25 July, 2025",
@@ -25,28 +47,6 @@ const HomeBlog = () => {
       description:
         "Express Entry: Proof of Funds Requirements Increased as of July 7 Immigration, Refugees and Citizenship Canada (IRCC) has raised the minimum settlement funds required for two of its main immigration programs: the Federal",
       redirectURl: "/key-developments-express-entry-fund-adjustements",
-    },
-    {
-      id: 3,
-      imgSrc: "img/Blogs/Canada’s Population growth rate slashed to Zero.png",
-      author: "Ketan Khaira",
-      date: "20 June, 2025",
-      title:
-        "Canada’s Population growth rate slashed to Zero",
-      description:
-        "Canada’s Immigration Slowdown: A Turning Point for Population Growth and Policy Reform In a significant shift from recent trends, Canada’s population growth has sharply decelerated in the first quarter of the year, marking the end of the post-pandemic immigration boom that had pushed",
-      redirectURl: "/canada-population-growth-stalled",
-    },
-    {
-      id: 4,
-      imgSrc: "img/Blogs/Federal Immigration Caps Raise Alarms.png",
-      author: "Ketan Khaira",
-      date: "20 April, 2025",
-      title:
-        "Federal Immigration Caps Raise Alarms",
-      description:
-        "Pierre Poilievre and Mark Carney appear to be approaching immigration differently on the campaign trail—but beneath the rhetoric, both are backing a continued slowdown in immigration levels, including cuts to temporary foreign workers and international students.",
-      redirectURl: "/federal-immigration-caps",
     }
   ];
 

@@ -5,6 +5,28 @@ const Blogs = () => {
   // Sample data array
   const [blogs] = useState([
     {
+      id: 15,
+      imgSrc: "img/Blogs/Canada’s Immigration Plan confirmed-Image.png",
+      author: "Ketan Khaira",
+      date: "2 Dec, 2026",
+      title:
+        "Canada’s New Immigration Plan",
+      description:
+        "CANADA'S 2027-2029 IMMIGRATION PLAN:WHAT'S CONFIRMED",
+      redirectURl: "/canada-new-immigration-plan",
+    },
+    {
+      id: 14,
+      imgSrc: "img/Blogs/New Rules issued for Express Entry -Image.png",
+      author: "Ketan Khaira",
+      date: "2 Dec, 2026",
+      title:
+        "New Rules issued for Express Entry",
+      description:
+        "New Rules issued for Express Entry",
+      redirectURl: "/new-rules-issued-for-express-entry",
+    },
+    {
       id: 13,
       imgSrc: "img/Blogs/End of Federal Hotel Funding for Asylum Seekers.png",
       author: "Ketan Khaira",
